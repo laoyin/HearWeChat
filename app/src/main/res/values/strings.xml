@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">听·见微信</string>
+    <string name="accessibility_service_description">用于读取微信聊天界面中的文本内容，为视障用户提供消息播报与后续图片理解能力。所有数据处理优先在手机本地完成，不上传到云端。</string>
+</resources>

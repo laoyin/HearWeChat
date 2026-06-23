@@ -1,0 +1,13 @@
+.gradle/
+.idea/
+local.properties
+build/
+app/build/
+app/.cxx/
+app/src/main/assets/qwen3-vl-mnn/
+captures/
+*.iml
+*.apk
+*.ap_
+*.aab
+*.log
